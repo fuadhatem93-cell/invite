@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f0e8">
+  <meta name="description" content="A beautiful digital wedding invitation for Ahmad and Sarah.">
+  <title>Ahmad & Sarah | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+  <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+
+  <!-- Opening envelope screen -->
+  <section class="envelope-screen" id="envelopeScreen" aria-label="Open your invitation">
+    <div class="corner-flower flower-top-left" aria-hidden="true">❀</div>
+    <div class="corner-flower flower-bottom-right" aria-hidden="true">✿</div>
+    <p class="eyebrow intro-eyebrow">A celebration of love</p>
+    <h1 class="intro-title">You are invited</h1>
+    <p class="intro-subtitle">A little envelope, a lifetime of love</p>
+
+    <button class="envelope-button" id="openInvitation" type="button" aria-label="Open the wedding invitation">
+      <span class="envelope-back"></span>
+      <span class="letter">
+        <span class="letter-monogram">A <i>&</i> S</span>
+        <span class="letter-small">Together forever</span>
+      </span>
+      <span class="envelope-front"></span>
+      <span class="envelope-flap"></span>
+      <span class="wax-seal">A<span>&</span>S</span>
+    </button>
+    <p class="open-hint"><span>✦</span> Click the envelope to open <span>✦</span></p>
+    <p class="intro-date">20 · 06 · 2027</p>
+  </section>
+
+  <!-- Main invitation -->
+  <main class="invitation hidden" id="invitation">
+    <header class="site-header">
+      <a class="brand" href="#home">A <span>&</span> S</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#details">The day</a>
+        <a href="#story">Our story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#rsvp">RSVP</a>
+      </nav>
+      <button class="music-toggle" id="musicToggle" type="button" aria-label="Toggle background music" title="Toggle music">
+        <span class="music-icon">♫</span><span class="music-label">Music</span>
+      </button>
+    </header>
+
+    <section class="hero section-shell" id="home">
+      <div class="hero-flower hero-flower-left" aria-hidden="true">✿</div>
+      <div class="hero-flower hero-flower-right" aria-hidden="true">❀</div>
+      <p class="eyebrow reveal">With love and joy, we invite you to celebrate</p>
+      <div class="ornament reveal"><span></span> ✧ <span></span></div>
+      <h1 class="couple-names reveal"><span>Ahmad</span><em>&</em><span>Sarah</span></h1>
+      <p class="hero-copy reveal">Two hearts. One beautiful journey.<br>And a day we would love to share with you.</p>
+      <div class="hero-date reveal">
+        <span>Sunday</span><i></i><strong>20</strong><i></i><span>June 2027</span>
+      </div>
+      <a class="text-link reveal" href="#details">Discover the celebration <span>↓</span></a>
+      <div class="scroll-note">SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="countdown-section section-shell reveal" aria-label="Countdown to the wedding">
+      <p class="eyebrow">The countdown begins</p>
+      <h2 class="section-title">Until our forever</h2>
+      <div class="countdown" id="countdown">
+        <div><strong id="days">000</strong><span>Days</span></div>
+        <b>:</b>
+        <div><strong id="hours">00</strong><span>Hours</span></div>
+        <b>:</b>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div>
+        <b>:</b>
+        <div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+    </section>
+
+    <section class="details-section section-shell" id="details">
+      <div class="section-heading reveal">
+        <p class="eyebrow">The wedding day</p>
+        <h2 class="section-title">A day to remember</h2>
+        <p class="section-description">We would be delighted to have you with us as we begin our new chapter.</p>
+      </div>
+      <div class="details-grid">
+        <article class="detail-card reveal">
+          <div class="detail-icon">♡</div>
+          <p class="eyebrow">The ceremony</p>
+          <h3>Wedding Ceremony</h3>
+          <p class="detail-date">Sunday, 20 June 2027</p>
+          <p>7:00 PM</p>
+          <div class="detail-divider">✧</div>
+          <h4>The Royal Wedding Hall</h4>
+          <p>Palestine</p>
+          <a class="outline-button" href="https://www.google.com/maps/search/?api=1&query=The+Royal+Wedding+Hall+Palestine" target="_blank" rel="noopener">View location ↗</a>
+        </article>
+        <article class="detail-card reveal">
+          <div class="detail-icon">✧</div>
+          <p class="eyebrow">Celebrate with us</p>
+          <h3>The Reception</h3>
+          <p class="detail-date">Following the ceremony</p>
+          <p>Join us for dinner, music and dancing.</p>
+          <div class="detail-divider">✧</div>
+          <h4>The Royal Wedding Hall</h4>
+          <p>Palestine</p>
+          <a class="outline-button" href="https://www.google.com/maps/search/?api=1&query=The+Royal+Wedding+Hall+Palestine" target="_blank" rel="noopener">Get directions ↗</a>
+        </article>
+      </div>
+      <a class="calendar-link reveal" id="calendarLink" href="#" target="_blank" rel="noopener">＋ Add to Google Calendar</a>
+    </section>
+
+    <section class="story-section section-shell" id="story">
+      <div class="section-heading reveal">
+        <p class="eyebrow">A little bit about us</p>
+        <h2 class="section-title">Our love story</h2>
+        <p class="section-description">Every great love story is beautiful, but ours is our favourite.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-marker">01</div>
+          <div class="timeline-content">
+            <p class="eyebrow">The beginning</p><h3>How we met</h3>
+            <p>One unexpected moment brought two paths together, and life became a little more beautiful.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-marker">02</div>
+          <div class="timeline-content">
+            <p class="eyebrow">A promise</p><h3>The proposal</h3>
+            <p>A question, a joyful “yes”, and a promise to keep choosing each other every day.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-marker">03</div>
+          <div class="timeline-content">
+            <p class="eyebrow">Our next chapter</p><h3>Our wedding day</h3>
+            <p>Now, surrounded by the people we love, we begin our forever.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery-section section-shell" id="gallery">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Moments & memories</p>
+        <h2 class="section-title">A glimpse of our world</h2>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-image image-tall reveal" data-full="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1400&q=85" aria-label="View wedding photograph">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80" alt="Romantic wedding table with flowers" loading="lazy">
+        </button>
+        <button class="gallery-image reveal" data-full="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1400&q=85" aria-label="View wedding photograph">
+          <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=80" alt="Elegant wedding bouquet" loading="lazy">
+        </button>
+        <button class="gallery-image reveal" data-full="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=1400&q=85" aria-label="View wedding photograph">
+          <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=900&q=80" alt="Wedding celebration details" loading="lazy">
+        </button>
+        <button class="gallery-image reveal" data-full="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?auto=format&fit=crop&w=1400&q=85" aria-label="View wedding photograph">
+          <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?auto=format&fit=crop&w=900&q=80" alt="Romantic wedding flowers" loading="lazy">
+        </button>
+      </div>
+    </section>
+
+    <section class="rsvp-section section-shell" id="rsvp">
+      <div class="rsvp-decoration" aria-hidden="true">❀</div>
+      <div class="section-heading reveal">
+        <p class="eyebrow">Kindly reply</p>
+        <h2 class="section-title">Will you join us?</h2>
+        <p class="section-description">Please let us know if you can celebrate this special day with us.</p>
+      </div>
+      <form class="rsvp-form reveal" id="rsvpForm">
+        <label for="guestName">Your full name</label>
+        <input id="guestName" name="guestName" type="text" placeholder="Enter your name" required>
+        <label for="attendance">Will you attend?</label>
+        <select id="attendance" name="attendance" required>
+          <option value="">Please select</option>
+          <option value="Yes, gladly!">Yes, gladly!</option>
+          <option value="Sorry, can't make it">Sorry, can't make it</option>
+        </select>
+        <label for="guests">Number of guests</label>
+        <select id="guests" name="guests">
+          <option value="1">1 guest</option><option value="2">2 guests</option>
+          <option value="3">3 guests</option><option value="4">4 guests</option>
+          <option value="5">5 guests</option>
+        </select>
+        <label for="message">A message for the couple <span>(optional)</span></label>
+        <textarea id="message" name="message" rows="3" placeholder="Write a little note..."></textarea>
+        <button class="solid-button" type="submit">Send my response <span>♡</span></button>
+        <p class="form-note">This sample form displays a confirmation in your browser. Connect it to an RSVP service to receive submissions.</p>
+      </form>
+      <div class="rsvp-success hidden" id="rsvpSuccess" role="status">
+        <span>♡</span><h3>Thank you!</h3><p>Your response means so much to us.</p>
+      </div>
+    </section>
+
+    <footer class="footer section-shell">
+      <div class="footer-flower" aria-hidden="true">✿</div>
+      <p class="eyebrow">With love,</p>
+      <h2 class="footer-names">Ahmad <em>&</em> Sarah</h2>
+      <p>We can't wait to celebrate with you!</p>
+      <div class="ornament"><span></span> ✧ <span></span></div>
+      <p class="footer-date">20 · 06 · 2027</p>
+      <button class="share-button" id="shareButton" type="button">Share this invitation ↗</button>
+      <small>Made with love</small>
+    </footer>
+  </main>
+
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo">×</button>
+    <img id="lightboxImage" src="" alt="Enlarged wedding photograph">
+  </div>
+
+  <audio id="backgroundMusic" loop preload="none">
+    <!-- Replace this URL with a licensed music file you own or have permission to use. -->
+    <source src="" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
